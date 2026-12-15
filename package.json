@@ -1,0 +1,9 @@
+{
+  "name": "ecochat-app",
+  "version": "1.0.0",
+  "description": "ECOGEN local web app with Google Gemini backend proxy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

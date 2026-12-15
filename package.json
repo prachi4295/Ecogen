@@ -2,6 +2,7 @@
   "name": "ecochat-app",
   "version": "1.0.0",
   "description": "ECOGEN local web app with Google Gemini backend proxy",
+  "homepage": "https://ecogen-plum.vercel.app",
   "type": "module",
   "main": "server.js",
   "engines": {

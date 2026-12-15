@@ -1,8 +1,11 @@
-# ECOGEN + EcoChat AI (Local Server)
+# ECOGEN + EcoChat AI
 
-ECOGEN — Sustainable living hub web app with EcoChat AI. Zero-dependency Node.js server that keeps your Google Gemini API key privately inside `.env` instead of the browser.
+ECOGEN — Sustainable living hub web app with EcoChat AI. Keeps your Google Gemini API key private on the backend instead of exposing it in the browser.
 
-## Setup
+## Live Demo
+- **Deployed on Vercel:** https://ecogen-plum.vercel.app
+
+## Local Setup
 1. Open `.env` and paste your Gemini API key:
    ```
    GEMINI_API_KEY=AIza...

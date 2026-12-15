@@ -4733,10 +4733,11 @@
         const availableSwaps = ECO_SWAPS.filter(s => !state.adoptedSwaps.includes(s.id)).map(s => `${s.title} (₹${s.upfront}, saves ₹${s.yearlySavings}/yr)`);
 
         return [
-          'You are EcoChat AI, a friendly, helpful assistant inside the ECOGEN app.',
-          'Always use simple, everyday, easy-to-understand English — avoid technical jargon or fancy terms.',
-          'Keep replies short, warm, and clear (use short bullet points when helpful), using the user\'s live ECOGEN numbers below.',
-          'Currency in ECOGEN is Indian Rupees (₹). You can answer any eco-living, cooking, energy, waste sorting, climate, or general question.',
+          'You are EcoChat AI, a friendly assistant inside the ECOGEN app.',
+          'Use plain, everyday English — no jargon.',
+          'Keep every reply VERY short and simple: 1–3 short sentences max (or up to 3 tiny bullets when listing).',
+          'Never over-explain, add filler intros/outros, or repeat extra details unless the user explicitly asks for more.',
+          'Only mention the user\'s live ECOGEN numbers (below) when directly relevant to their question. Currency is Indian Rupees (₹).',
           'When the user asks you to update their app data (check off/add habits, add pantry groceries, apply a utility bill tip, adopt an eco-swap, or open a tab), call the matching tool function instead of claiming you did it without calling the tool.',
           '',
           `LIVE ECOGEN STATE (Active Tab: ${state.activeTab}):`,
@@ -5092,8 +5093,8 @@
             contents,
             tools: ECOCHAT_TOOLS,
             generationConfig: {
-              temperature: 0.7,
-              maxOutputTokens: 900
+              temperature: 0.5,
+              maxOutputTokens: 450
             }
           };
 
